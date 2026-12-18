@@ -1,6 +1,43 @@
 import type Project from "./model/Project.ts";
 
 export const PROJECTS: Project[] = [
+  // TODO: Uncomment ScanDesk (and its translations in src/i18n/lang/es.ts,
+  // en.ts and cat.ts) once its mockup exists at /mockups/mockupScandesk.webp.
+  /*
+  {
+    titleKey: "projects.scandesk.title",
+    descKey: "projects.scandesk.desc",
+    image: "/mockups/mockupScandesk.webp",
+    stack: [
+      {
+        category: "FRONTEND",
+        name: "Angular",
+        icon: "/icons/angular.svg",
+        learning: true,
+      },
+      {
+        category: "FRONTEND",
+        name: "TypeScript",
+        icon: "/icons/ts.svg",
+        learning: false,
+      },
+      {
+        category: "BACKEND",
+        name: "Laravel",
+        icon: "/icons/laravel.svg",
+        learning: true,
+      },
+      {
+        category: "BACKEND",
+        name: "Node.js",
+        icon: "/icons/nodejs.svg",
+        learning: false,
+      },
+    ],
+    githubUrl: "https://github.com/oriioll/scandesk",
+    status: "Active dev",
+  },
+  */
   {
     titleKey: "projects.autotracker.title",
     descKey: "projects.autotracker.desc",

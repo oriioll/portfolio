@@ -55,6 +55,13 @@ export default {
       title: "AutoTracker - Gmail order tracking powered by AI",
       desc: "Web app that reads your Gmail, detects orders with AI and centralizes merchant, price, carrier and tracking in a single dashboard.",
     },
+    // TODO: Uncomment together with the ScanDesk project in src/data/projects.ts.
+    /*
+    scandesk: {
+      title: "ScanDesk - Inventory and sales with your phone as a scanner",
+      desc: "Full-stack web application to manage inventory and sales using your phone as a barcode scanner, with a stats dashboard and a custom Laravel REST API.",
+    },
+    */
   },
   footer: {
     build: "Built with:",
