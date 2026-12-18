@@ -55,6 +55,13 @@ export default {
       title: "AutoTracker - Seguiment de comandes des de Gmail amb IA",
       desc: "Aplicació web que llegeix el teu Gmail, detecta comandes amb IA i centralitza botiga, preu, transportista i seguiment en un sol tauler.",
     },
+    // TODO: Uncomment together with the ScanDesk project in src/data/projects.ts.
+    /*
+    scandesk: {
+      title: "ScanDesk - Inventari i vendes amb escàner des del mòbil",
+      desc: "Aplicació web full-stack per gestionar inventari i vendes utilitzant el mòbil com a escàner de codis de barres, amb tauler d'estadístiques i API REST pròpia en Laravel.",
+    },
+    */
   },
   footer: {
     build: "Fet amb:",
